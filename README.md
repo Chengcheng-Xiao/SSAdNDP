@@ -21,7 +21,7 @@ The code is written in `Fortran 90`, and requires the `BLAS95` and `LAPACK95` li
   * apply `interfaces/VASP_interface/proj_VASP_5.4.patch` by putting it in VASP source code's root directory and:
   ```
   patch -p0 < proj_VASP_5.4.patch # for v5.4.4
-  patch -p0 < proj_VASP_6.5.patch # for v6.5.0
+  patch -p0 < proj_VASP_6.5.0.patch # for v6.5.0
   ```
   * Compile VASP as usual.
 

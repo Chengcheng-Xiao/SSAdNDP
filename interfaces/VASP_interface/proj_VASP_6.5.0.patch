@@ -1,0 +1,21 @@
+--- scr/dgamma.F
++++ scr/dgamma.F
+@@ -1058,5 +1058,7 @@
+ !
+ !
+ !  end dgamma
+ !
++     call projection_output
++
+      end
+
+--- scr/makefile
++++ scr/makefile
+@@ -152,4 +152,7 @@
+ %.o: %.f
+	$(FC) $(FFLAGS) -c -o $@ $<
+ %.o: %.F
+	$(FC) $(FFLAGS) -c -o $@ $<
++
++projection_output.o: projection_output.F
++	$(FC) $(FFLAGS) -c -o projection_output.o projection_output.F
